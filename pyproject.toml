@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facetruth-ai"
+version = "1.0.0"
+description = "FaceTruth AI — Industry-Grade AI vs Human Face Forensics Desktop Application"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PyQt5>=5.15",
+    "QtAwesome>=1.4",
+    "opencv-python>=4.10",
+    "onnxruntime>=1.18",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "pillow>=10.0",
+    "reportlab>=4.0",
+    "huggingface-hub>=0.24",
+]
+
+[project.scripts]
+facetruth = "facetruth.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
